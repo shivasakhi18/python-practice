@@ -1,3 +1,4 @@
 name = input("Enter your name: ")
 print("Hello", name)
 print("Welcome to my Python journey!")
+print("My first Github project!")
